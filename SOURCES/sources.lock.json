@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libassuan-3.0.2.tar.bz2",
+      "gost12": "b604e06c73b0796f5d52abfd5587ebf8411850cdb632b6e99fa31eb9e1b11453",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libassuan-3.0.2.tar.bz2",
+      "remote_url": "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2",
+      "sha256": "d2931cdad266e633510f9970e1a2f346055e351bb19f9b78912475b8074c36f6",
+      "size": 593917,
+      "token": "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2",
+      "wanted": "libassuan-3.0.2.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libassuan",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.0.2-1",
+    "name": "libassuan",
+    "release": "1",
+    "version": "3.0.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libassuan.spec",
+    "gost12": "9835b426e3ab5f54117eb1036789e07057c0b593dde84a542dd125bbfdc31c97",
+    "preprocessed_sha256": "f581fbe74453c04d893da0c82bc05017a9dcc4c4b9ba99f50e9a4d760a1310a1",
+    "sha256": "7e72fd80faeef03a79b30c0a8e4dc1e1454c621a0aaff4181bc675aa59f94a48"
+  }
+}

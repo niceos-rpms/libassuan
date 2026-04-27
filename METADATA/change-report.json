@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libassuan",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.0.2-1",
+        "old": "3.0.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libassuan",
+        "old": "libassuan"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.0.2",
+        "old": "3.0.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libassuan-3.0.2.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "7e72fd80faeef03a79b30c0a8e4dc1e1454c621a0aaff4181bc675aa59f94a48",
+      "exists_in_core": true,
+      "new_sha256": "7e72fd80faeef03a79b30c0a8e4dc1e1454c621a0aaff4181bc675aa59f94a48",
+      "old_lock_sha256": "7e72fd80faeef03a79b30c0a8e4dc1e1454c621a0aaff4181bc675aa59f94a48"
+    },
+    "spec_file": "libassuan.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libassuan",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libassuan:libassuan:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libgpg-error-devel >= 1.21"
+    ],
+    "Requires": [
+      "libassuan = 3.0.2-1",
+      "libgpg-error >= 1.21",
+      "pkg-config"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libassuan@3.0.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ff76a0fd93b3947c061cd4c6a266a510f0d65f52e929c6bf4febf11f604e9221",
+  "metadata_format": 2,
+  "package_dir": "libassuan",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libassuan.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libassuan-3.0.2.tar.bz2",
+        "gost12": "b604e06c73b0796f5d52abfd5587ebf8411850cdb632b6e99fa31eb9e1b11453",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libassuan-3.0.2.tar.bz2",
+        "remote_url": "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2",
+        "sha256": "d2931cdad266e633510f9970e1a2f346055e351bb19f9b78912475b8074c36f6",
+        "size": 593917,
+        "token": "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2",
+        "wanted": "libassuan-3.0.2.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.0.2-1",
+    "gost12": "9835b426e3ab5f54117eb1036789e07057c0b593dde84a542dd125bbfdc31c97",
+    "license": "LGPLv2.1+ and GPLv3+",
+    "name_tag": "libassuan",
+    "preprocessed_sha256": "f581fbe74453c04d893da0c82bc05017a9dcc4c4b9ba99f50e9a4d760a1310a1",
+    "release": "1",
+    "sha256": "7e72fd80faeef03a79b30c0a8e4dc1e1454c621a0aaff4181bc675aa59f94a48",
+    "summary": "Assuan IPC library used by GnuPG and related components",
+    "url": "https://www.gnupg.org/related_software/libassuan/index.html",
+    "version": "3.0.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.gnupg.org"
+    ]
+  }
+}

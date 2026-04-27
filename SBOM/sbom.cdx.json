@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/related_software/libassuan/index.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPLv2.1+ and GPLv3+"
+          }
+        }
+      ],
+      "name": "libassuan",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libassuan"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7e72fd80faeef03a79b30c0a8e4dc1e1454c621a0aaff4181bc675aa59f94a48"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff76a0fd93b3947c061cd4c6a266a510f0d65f52e929c6bf4febf11f604e9221"
+        }
+      ],
+      "purl": "pkg:rpm/libassuan@3.0.2-1",
+      "type": "library",
+      "version": "3.0.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d2931cdad266e633510f9970e1a2f346055e351bb19f9b78912475b8074c36f6"
+        }
+      ],
+      "name": "libassuan-3.0.2.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libassuan-3.0.2.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/related_software/libassuan/index.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPLv2.1+ and GPLv3+"
+          }
+        }
+      ],
+      "name": "libassuan",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libassuan"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7e72fd80faeef03a79b30c0a8e4dc1e1454c621a0aaff4181bc675aa59f94a48"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff76a0fd93b3947c061cd4c6a266a510f0d65f52e929c6bf4febf11f604e9221"
+        }
+      ],
+      "purl": "pkg:rpm/libassuan@3.0.2-1",
+      "type": "library",
+      "version": "3.0.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
